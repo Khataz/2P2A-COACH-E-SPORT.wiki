@@ -1,5 +1,3 @@
-# Personas
-
 ## Thibault
 * 14 years old amateur player
 * Born with IT
